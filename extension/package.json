@@ -1,0 +1,35 @@
+{
+  "name": "tickly-ai-extension",
+  "displayName": "Tickly AI",
+  "version": "0.1.0",
+  "description": "Auto-detects T&C checkboxes and analyses legal documents using AI",
+  "scripts": {
+    "dev": "plasmo dev",
+    "build": "plasmo build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "firebase": "^11.2.0",
+    "plasmo": "^0.90.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@plasmohq/prettier-plugin-sort-imports": "^4.0.1",
+    "@types/chrome": "^0.0.287",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.2"
+  },
+  "manifest": {
+    "permissions": [
+      "storage",
+      "activeTab",
+      "identity"
+    ],
+    "host_permissions": [
+      "<all_urls>"
+    ]
+  }
+}
