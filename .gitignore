@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+.plasmo/
+.vercel/
+.output/
+
+# Environment
+.env
+.env.local
+.env.production
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+
+# Extension build artifacts
+extension/build/
+extension/chrome-mv3-prod/
+extension/chrome-mv3-dev/
+
+# Vercel
+backend/.vercel/
+
+# Temp
+tmp/

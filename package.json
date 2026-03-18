@@ -1,0 +1,23 @@
+{
+  "name": "tickly-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tickly AI — Browser extension that analyses Terms & Conditions before you agree",
+  "workspaces": [
+    "extension",
+    "backend",
+    "shared"
+  ],
+  "scripts": {
+    "dev:extension": "pnpm --filter extension dev",
+    "dev:backend": "pnpm --filter backend dev",
+    "build:extension": "pnpm --filter extension build",
+    "build:backend": "pnpm --filter backend build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint"
+  },
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=18"
+  }
+}
